@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**M0rttim3rx/M0rttim3rx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Skills
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,c,go,react,nodejs,supabase,aws,azure,docker,postgresql,deno" />
+    <img src="https://skillicons.dev/icons?i=express,vuejs,bootstrap,tailwind,sass,prisma,vite,figma,mysql,jest,vscode,matlab" />
+    <img src="https://skillicons.dev/icons?i=kali,sublime,emacs,ubuntu,arch,npm,bash,linux,bsd,vim,elixir,haskell" />
+  </a>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Stats
+  <div align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=M0rttim3rx&show_icons=true&theme=tokyonight&hide=issues" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M0rttim3rx&layout=compact&theme=tokyonight" height="150"/>
+  </div>
